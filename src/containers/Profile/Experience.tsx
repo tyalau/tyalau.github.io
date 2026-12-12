@@ -15,7 +15,7 @@ import DrawnConnector from '@/components/DrawnConnector'
 import ScrollSection from '@/components/ScrollSection'
 import withMotion, { withStagger } from '@/components/withMotion'
 import { SECTIONS } from '@/constants'
-import { Experience } from '@/types'
+import type { Experience } from '@/types'
 
 type ExperienceProps = {
   data: Experience[]

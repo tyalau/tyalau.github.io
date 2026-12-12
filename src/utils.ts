@@ -1,4 +1,4 @@
-import { ChipProps } from '@mui/material/Chip'
+import type { ChipProps } from '@mui/material/Chip'
 
 export const getLanguageColour = (language: string): ChipProps['color'] => {
   switch (language.toLowerCase()) {

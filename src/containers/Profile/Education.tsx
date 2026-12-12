@@ -4,7 +4,7 @@ import Stack from '@mui/material/Stack'
 import Typography from '@mui/material/Typography'
 import { HiLocationMarker } from 'react-icons/hi'
 import { MotionSectionHeader, MotionStack } from '@/components/withMotion'
-import { Education } from '@/types'
+import type { Education } from '@/types'
 
 type EducationProps = {
   data: Education[]

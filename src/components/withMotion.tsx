@@ -1,9 +1,9 @@
 'use client'
 
-import { ElementType, ComponentPropsWithoutRef, RefAttributes, createContext, useContext, useMemo } from 'react'
+import { type ElementType, type ComponentPropsWithoutRef, type RefAttributes, createContext, useContext, useMemo } from 'react'
 import Grid from '@mui/material/Grid'
 import Stack from '@mui/material/Stack'
-import { motion, MotionProps, useReducedMotion, Variants } from 'motion/react'
+import { motion, type MotionProps, useReducedMotion, type Variants } from 'motion/react'
 import SectionHeader from '@/components/SectionHeader'
 
 type WithComponentProp<T extends ElementType, R = HTMLElement> = ComponentPropsWithoutRef<T> &

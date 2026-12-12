@@ -4,7 +4,7 @@ import Intro from '@/containers/Profile/Intro'
 import Social from '@/containers/Profile/Social'
 import TechStack from '@/containers/Profile/TechStack'
 import client from '@/sanity/client'
-import { ProfileQueryResult } from '@/types'
+import type { ProfileQueryResult } from '@/types'
 import { formatMonth } from '@/utils'
 
 const PROFILE_QUERY = `*[_type == "siteSettings"][0]{
