@@ -1,2 +1,6 @@
 .next/
 pnpm-lock.yaml
+
+# Synced from tyalau/.github (pnpm sync:claude); formatting them would make them differ from the source
+.claude/rules/
+.claude/skills/
