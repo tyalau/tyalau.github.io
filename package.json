@@ -35,7 +35,7 @@
   "devDependencies": {
     "@commitlint/cli": "^21.0.1",
     "@commitlint/config-conventional": "^21.0.1",
-    "@tyalau/eslint-config": "0.1.0-beta.1",
+    "@tyalau/eslint-config": "0.1.0-beta.2",
     "@tyalau/prettier-config": "0.1.0-beta.1",
     "@tyalau/typescript-config": "0.1.0-beta.0",
     "@types/node": "^26",

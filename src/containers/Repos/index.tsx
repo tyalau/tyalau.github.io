@@ -19,7 +19,7 @@ export default async function Repos() {
   const res = await fetch(url.toString(), {
     next: { revalidate: 3600 },
     headers: {
-      Authorization: `Bearer ${process.env.NEXT_PUBLIC_GITHUB_TOKEN}`,
+      Authorization: `Bearer ${process.env.REPOS_GITHUB_TOKEN}`,
     },
   })
 

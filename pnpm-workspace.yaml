@@ -1,2 +1,4 @@
 allowBuilds:
   unrs-resolver: true
+minimumReleaseAgeExclude:
+  - "@tyalau/eslint-config@0.1.0-beta.2"
