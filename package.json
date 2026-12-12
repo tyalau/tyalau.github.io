@@ -15,7 +15,8 @@
     "check-types": "tsc --noEmit",
     "format": "prettier --write \"**/*.{js,jsx,mjs,ts,tsx,css,scss,md,json,yaml,yml}\"",
     "format:check": "prettier --check \"**/*.{js,jsx,mjs,ts,tsx,css,scss,md,json,yaml,yml}\"",
-    "prepare": "husky"
+    "prepare": "husky",
+    "sync:claude": "pnpm dlx degit tyalau/.github/claude/rules .claude/rules --force && pnpm dlx degit tyalau/.github/claude/skills .claude/skills --force"
   },
   "dependencies": {
     "@emotion/cache": "^11.14.0",
