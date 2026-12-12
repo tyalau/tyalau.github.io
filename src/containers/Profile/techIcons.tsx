@@ -1,4 +1,4 @@
-import { IconType } from 'react-icons'
+import type { IconType } from 'react-icons'
 import { FaAws, FaJava } from 'react-icons/fa'
 import { LuCode } from 'react-icons/lu'
 import {

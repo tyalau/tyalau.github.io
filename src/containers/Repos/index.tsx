@@ -1,6 +1,6 @@
 import Projects from '@/containers/Repos/Projects'
 import client from '@/sanity/client'
-import { Repo } from '@/types'
+import type { Repo } from '@/types'
 
 const FEATURED_PROJECTS_QUERY = `{
   "githubUsername": *[_type == "siteSettings"][0].githubUsername,

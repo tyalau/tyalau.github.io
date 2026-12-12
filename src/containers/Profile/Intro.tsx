@@ -6,7 +6,7 @@ import { HiOutlineArrowDown } from 'react-icons/hi'
 import TypingHeadline from '@/components/TypingHeadline'
 import { MotionStack, MotionStagger } from '@/components/withMotion'
 import { SECTIONS } from '@/constants'
-import { Intro } from '@/types'
+import type { Intro } from '@/types'
 import { scrollToSection } from '@/utils'
 
 // Hero, top to bottom: grey mono `// location`, huge gradient name, typing role line, about paragraphs, two buttons.

@@ -6,7 +6,7 @@ import Typography from '@mui/material/Typography'
 import ScrollSection from '@/components/ScrollSection'
 import withMotion, { MotionStack, MotionStagger } from '@/components/withMotion'
 import { SECTIONS } from '@/constants'
-import { TechStack } from '@/types'
+import type { TechStack } from '@/types'
 import { getTech } from './techIcons'
 
 const MotionChip = withMotion(Chip, 'pop')

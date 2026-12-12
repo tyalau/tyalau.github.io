@@ -12,7 +12,7 @@ import ScrollSection from '@/components/ScrollSection'
 import SpotlightCard from '@/components/SpotlightCard'
 import withMotion, { MotionGrid } from '@/components/withMotion'
 import { SECTIONS } from '@/constants'
-import { Repo } from '@/types'
+import type { Repo } from '@/types'
 import { getLanguageColour } from '@/utils'
 
 type ProjectProps = {

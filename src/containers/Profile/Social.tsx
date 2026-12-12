@@ -4,7 +4,7 @@ import Box from '@mui/material/Box'
 import Button from '@mui/material/Button'
 import { FaGithub, FaGoodreads, FaLinkedin, FaMedium } from 'react-icons/fa'
 import { MotionStack } from '@/components/withMotion'
-import { SocialLink, SocialPlatform } from '@/types'
+import type { SocialLink, SocialPlatform } from '@/types'
 
 const SOCIAL_PLATFORMS: Record<SocialPlatform, { icon: React.ReactNode; name: string }> = {
   github: {

@@ -1,7 +1,7 @@
 'use client'
 
 import { forwardRef } from 'react'
-import Card, { CardProps } from '@mui/material/Card'
+import Card, { type CardProps } from '@mui/material/Card'
 
 // Makes a card light up under the mouse: a soft pink spotlight follows the cursor while hovering.
 // The glow itself is drawn by the MuiCard hover style in theme.ts (its size and colour are there);
