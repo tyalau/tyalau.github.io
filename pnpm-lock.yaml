@@ -213,14 +213,14 @@ importers:
         specifier: ^21.3.0
         version: 21.3.0
       '@tyalau/eslint-config':
-        specifier: 0.1.0-beta.2
-        version: 0.1.0-beta.2(@typescript-eslint/parser@8.75.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+        specifier: 0.1.0
+        version: 0.1.0(@typescript-eslint/parser@8.75.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       '@tyalau/prettier-config':
-        specifier: 0.1.0-beta.1
-        version: 0.1.0-beta.1(prettier@3.10.2)(supports-color@8.1.1)
+        specifier: 0.1.0
+        version: 0.1.0(prettier@3.10.2)
       '@tyalau/typescript-config':
-        specifier: 0.1.0-beta.0
-        version: 0.1.0-beta.0
+        specifier: 0.1.0
+        version: 0.1.0
       '@types/node':
         specifier: ^26
         version: 26.6.11
@@ -2687,14 +2687,14 @@ packages:
   '@tanstack/virtual-core@3.19.6':
     resolution: {integrity: sha512-CsTW892z23gy7IyxYTTorVu1uZWB+0N349rSMgKz4rFLPpLza7F7TpcCKeI5iUAwYQCt8QUlOU67J+KXCxtpGw==}
 
-  '@trivago/prettier-plugin-sort-imports@6.0.2':
-    resolution: {integrity: sha512-3DgfkukFyC/sE/VuYjaUUWoFfuVjPK55vOFDsxD56XXynFMCZDYFogH2l/hDfOsQAm1myoU/1xByJ3tWqtulXA==}
+  '@trivago/prettier-plugin-sort-imports@6.1.2':
+    resolution: {integrity: sha512-655qf8TVMu+KqTYMnw0b+2pDZ4oXDYeyOTvLy5XZjqd7drLb9KgYG/Dcy1+lrMvfvjSEQazakMvP8HN0bznUvA==}
     engines: {node: '>= 20'}
     peerDependencies:
       '@vue/compiler-sfc': 3.x
       prettier: 2.x - 3.x
       prettier-plugin-ember-template-tag: '>= 2.0.0'
-      prettier-plugin-svelte: 3.x
+      prettier-plugin-svelte: 3.x || 4.x
       svelte: 4.x || 5.x
     peerDependenciesMeta:
       '@vue/compiler-sfc':
@@ -2706,19 +2706,19 @@ packages:
       svelte:
         optional: true
 
-  '@tyalau/eslint-config@0.1.0-beta.2':
-    resolution: {integrity: sha512-g/TBVNSfWN8DU3EOrZ0dNWI4x0r81dyQZuFpWwB8bA6SMraQx5i5aaT6n41GVKZ2odriAtPcM8MJft3gtgnGNg==}
+  '@tyalau/eslint-config@0.1.0':
+    resolution: {integrity: sha512-SiJ7/3onq4zvqOgNq/1U2CCbKfmLm9+kQYaqLkJtGY27rWTnrLLEka61e+dvP+YfE63cCGGOeY2UvBsybR5qJg==}
     peerDependencies:
       eslint: ^9.39.1
       typescript: '>=5.9.2 <6.1.0'
 
-  '@tyalau/prettier-config@0.1.0-beta.1':
-    resolution: {integrity: sha512-0DpNfNTUxbzhNx6IwILiR86wxh9aFqsM88BlsBXGRt3zXCEryNO7volKY4dkEFSF3EGmNS1T5vsDmQbhuc9rfA==}
+  '@tyalau/prettier-config@0.1.0':
+    resolution: {integrity: sha512-p0wXMc0V8jC2wfmtOxVLrlIkL41ZwV3w/jcwzw31AtnpTUCOzZsa57+AR8qfoVIXqJXRUplFWkLgCCedmOk+SA==}
     peerDependencies:
       prettier: ^3.8.2
 
-  '@tyalau/typescript-config@0.1.0-beta.0':
-    resolution: {integrity: sha512-U9/1CcweaOqSGTPKcPjDjcVtW5GGKsRhWhtlABXMP1DXpV3wP7bdq8n8QzSmPcgCfLlYlM6mt0xMLInHm8o6ug==}
+  '@tyalau/typescript-config@0.1.0':
+    resolution: {integrity: sha512-GXYlvToYmN8ZhLQ1QLudKZu8GneQ9nm6buxDk3JAMel3NheQldDd6lmrWmzCuj/jB5smNW8Fv6yqqcqHYRUONA==}
 
   '@tybys/wasm-util@0.10.4':
     resolution: {integrity: sha512-W3c4gRigFS0T/Ma4qIYF3GDAc5AQdHb1yL5znJT1Zv1YaD9Kitx656wBjvr19qbiosmZT8lWDM5BEMynUqX65A==}
@@ -3248,9 +3248,6 @@ packages:
 
   brace-expansion@1.1.21:
     resolution: {integrity: sha512-9zeA+KLZNNzglF2TPKRQEDyx6Yby7daAkuy8MiPzpXPsYDWi/DRM8jmwUDxokQjYqBpv5DgPiwD4h4ZZSy1Ujw==}
-
-  brace-expansion@2.1.7:
-    resolution: {integrity: sha512-uZbew1NqdmPDTMJ8ah1y+b+9QEJrfkXFk3RcTQw3X0jW/xRUvFKsg1CfQdSYGdTbXZWExtU3J3ccxtnfw1Fi0g==}
 
   brace-expansion@5.0.12:
     resolution: {integrity: sha512-YovQ3rzhaLMIrDjNDMkNS01tea93qhEhG5xy8f6+R0l+dw3Ki+5sCoIoI942iuLZTHWogWktgwVDhU09iNEimQ==}
@@ -4808,10 +4805,6 @@ packages:
   minimatch@3.1.5:
     resolution: {integrity: sha512-VgjWUsnnT6n+NUk6eZq77zeFdpW2LWDzP6zFGrCbHXiYNul5Dzqk2HHQ5uFH2DNW5Xbp8+jVzaeNt94ssEEl4w==}
 
-  minimatch@9.0.9:
-    resolution: {integrity: sha512-OBwBN9AL4dqmETlpS2zasx+vTeWclWzkblfZk7KTA5j3jeOONz/tRCnZomUyvNg83wL5Zv9Ss6HMJXAgL8R2Yg==}
-    engines: {node: '>=16 || 14 >=14.17'}
-
   minimist@1.2.8:
     resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
 
@@ -5487,11 +5480,6 @@ packages:
 
   semver@6.3.1:
     resolution: {integrity: sha512-BR7VvDCVHO+q2xBEWskxS6DJE1qRnb7DxzUrogb71CWoSficBxYsiAGd+Kl0mmq/MprG9yArRkyrQxTO6XjMzA==}
-    hasBin: true
-
-  semver@7.8.5:
-    resolution: {integrity: sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==}
-    engines: {node: '>=10'}
     hasBin: true
 
   semver@7.8.6:
@@ -9217,21 +9205,17 @@ snapshots:
 
   '@tanstack/virtual-core@3.19.6': {}
 
-  '@trivago/prettier-plugin-sort-imports@6.0.2(prettier@3.10.2)(supports-color@8.1.1)':
+  '@trivago/prettier-plugin-sort-imports@6.1.2(prettier@3.10.2)':
     dependencies:
       '@babel/generator': 7.29.8
       '@babel/parser': 7.29.9
-      '@babel/traverse': 7.29.10(supports-color@8.1.1)
       '@babel/types': 7.29.8
       javascript-natural-sort: 0.7.1
-      lodash-es: 4.18.1
-      minimatch: 9.0.9
+      minimatch: 11.0.12
       parse-imports-exports: 0.2.4
       prettier: 3.10.2
-    transitivePeerDependencies:
-      - supports-color
 
-  '@tyalau/eslint-config@0.1.0-beta.2(@typescript-eslint/parser@8.75.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
+  '@tyalau/eslint-config@0.1.0(@typescript-eslint/parser@8.75.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
       '@eslint/js': 9.39.5
       eslint: 9.39.5(jiti@2.7.0)(supports-color@8.1.1)
@@ -9250,18 +9234,17 @@ snapshots:
       - eslint-plugin-import-x
       - supports-color
 
-  '@tyalau/prettier-config@0.1.0-beta.1(prettier@3.10.2)(supports-color@8.1.1)':
+  '@tyalau/prettier-config@0.1.0(prettier@3.10.2)':
     dependencies:
-      '@trivago/prettier-plugin-sort-imports': 6.0.2(prettier@3.10.2)(supports-color@8.1.1)
+      '@trivago/prettier-plugin-sort-imports': 6.1.2(prettier@3.10.2)
       prettier: 3.10.2
     transitivePeerDependencies:
       - '@vue/compiler-sfc'
       - prettier-plugin-ember-template-tag
       - prettier-plugin-svelte
-      - supports-color
       - svelte
 
-  '@tyalau/typescript-config@0.1.0-beta.0': {}
+  '@tyalau/typescript-config@0.1.0': {}
 
   '@tybys/wasm-util@0.10.4':
     dependencies:
@@ -9763,10 +9746,6 @@ snapshots:
     dependencies:
       balanced-match: 1.0.2
       concat-map: 0.0.1
-
-  brace-expansion@2.1.7:
-    dependencies:
-      balanced-match: 1.0.2
 
   brace-expansion@5.0.12:
     dependencies:
@@ -10968,7 +10947,7 @@ snapshots:
 
   is-bun-module@2.0.0:
     dependencies:
-      semver: 7.8.5
+      semver: 7.8.6
 
   is-callable@1.2.7: {}
 
@@ -11423,10 +11402,6 @@ snapshots:
   minimatch@3.1.5:
     dependencies:
       brace-expansion: 1.1.21
-
-  minimatch@9.0.9:
-    dependencies:
-      brace-expansion: 2.1.7
 
   minimist@1.2.8: {}
 
@@ -12268,8 +12243,6 @@ snapshots:
   semver@5.7.2: {}
 
   semver@6.3.1: {}
-
-  semver@7.8.5: {}
 
   semver@7.8.6: {}
 
