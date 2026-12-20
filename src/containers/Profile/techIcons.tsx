@@ -4,6 +4,7 @@ import { LuCode } from 'react-icons/lu'
 import {
   SiAngular,
   SiAstro,
+  SiClaudecode,
   SiCss,
   SiCypress,
   SiDjango,
@@ -20,7 +21,9 @@ import {
   SiHtml5,
   SiJavascript,
   SiJest,
+  SiModelcontextprotocol,
   SiMongodb,
+  SiMui,
   SiMysql,
   SiNestjs,
   SiNetlify,
@@ -78,6 +81,7 @@ const TECH: Record<string, Tech> = {
   tailwindcss: { title: 'Tailwind CSS', Icon: SiTailwindcss },
   redux: { title: 'Redux', Icon: SiRedux },
   graphql: { title: 'GraphQL', Icon: SiGraphql },
+  mui: { title: 'MUI', Icon: SiMui },
 
   express: { title: 'Express', Icon: SiExpress },
   nestjs: { title: 'NestJS', Icon: SiNestjs },
@@ -96,6 +100,9 @@ const TECH: Record<string, Tech> = {
   supabase: { title: 'Supabase', Icon: SiSupabase },
   firebase: { title: 'Firebase', Icon: SiFirebase },
   sanity: { title: 'Sanity', Icon: SiSanity },
+
+  claudecode: { title: 'Claude Code', Icon: SiClaudecode },
+  mcp: { title: 'MCP', Icon: SiModelcontextprotocol },
 
   jest: { title: 'Jest', Icon: SiJest },
   vitest: { title: 'Vitest', Icon: SiVitest },
